@@ -342,3 +342,13 @@ h1,h2,h3,h4{font-family:'Sora',system-ui,sans-serif;font-weight:700}
 .svc-ic{background:#fff7ec;border:1px solid rgba(199,156,90,.55);box-shadow:0 8px 20px rgba(0,0,0,.18)}
 .svc-ic svg{width:34px;height:34px}
 @media(max-width:480px){.foot{gap:18px;font-size:.85rem}.foot>*{min-width:0;overflow-wrap:break-word}.foot-brand img{width:118px}footer{padding-bottom:96px}}
+
+/* v9 owner fix: headline balanced size, mobile + PC dono par saaf tareeqay se */
+.hero h1{font-size:clamp(2.55rem,4.1vw,3.75rem);line-height:1.1;letter-spacing:-.015em;font-weight:800;margin:18px 0 20px;max-width:11.5ch}
+.hero h1 em{display:inline-block;margin-top:.08em}
+.hero .lead{max-width:46ch}
+@media(max-width:900px){.hero h1{font-size:clamp(2.3rem,6vw,3rem)}}
+@media(max-width:560px){
+.hero h1{font-size:2.08rem;line-height:1.14;margin:14px 0 16px;max-width:12ch}
+.hero .lead{font-size:.95rem;line-height:1.6}
+}
