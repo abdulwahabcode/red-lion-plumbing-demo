@@ -3,135 +3,349 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Red Lion 24/7 Emergency Plumbing, Heating & Drains — Long Island, NY</title>
-<meta name="description" content="24/7 emergency plumbing, heating and drain service in Nassau & Suffolk County. Licensed & insured, owner-operated, 30+ years. Call (516) 212-7879.">
+<title>Red Lion 24/7 Emergency Plumbing, Heating &amp; Drains — Long Island, NY</title>
+<meta name="description" content="Red Lion 24/7 Emergency Plumbing, Heating & Drains. Licensed & insured, 30+ years experience. Serving Nassau & Suffolk County, Long Island. Call (516) 212-7879.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,500;0,700;0,800;0,900;1,800;1,900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="loader" id="loader"><div class="loader-ring"></div></div>
 
-<header>
+<div id="loader" aria-hidden="true">
+  <div class="loader-ring"><span>RL</span></div>
+  <p>RED LION</p>
+</div>
+
+<div class="topbar">
+  <span class="pulse-dot"></span>
+  <span>24/7 Emergency Service — Nassau &amp; Suffolk County</span>
+  <a href="tel:+15162127879">(516) 212-7879</a>
+</div>
+
+<header class="header">
   <div class="wrap nav">
-    <a class="brand" href="#">
+    <a class="brand" href="#top" aria-label="Red Lion Plumbing home">
       <span class="mark">RL</span>
-      <span class="brand-text">Red Lion<small>Emergency Plumbing</small></span>
+      <span class="brand-text"><strong>RED LION</strong><small>Plumbing · Heating · Drains</small></span>
     </a>
-    <nav class="links">
-      <a href="#services">Services</a><a href="#areas">Areas</a><a href="#specials">Specials</a><a href="#reviews">Reviews</a>
+    <nav class="links" aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
+      <a href="#specials">Specials</a>
+      <a href="#areas">Areas</a>
     </nav>
-    <a class="cta" href="tel:+15162127879">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-      <span class="cta-num">(516) 212-7879</span><span class="cta-short">Call Now</span>
+    <a class="call-pill" href="tel:+15162127879">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>Call Now</span>
     </a>
   </div>
 </header>
 
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <p class="eyebrow">Long Island · Nassau &amp; Suffolk County</p>
-      <h1>24/7 Emergency <span class="accent">Plumbing</span> — Ready to Roar.</h1>
-      <p class="lead">Burst pipe, no hot water, backed-up drain? The King of Plumbing answers day and night — licensed, owner-operated, 30+ years on Long Island.</p>
-      <div class="hero-btns">
-        <a class="btn solid" href="tel:+15162127879">Call (516) 212-7879</a>
-        <a class="btn ghost" href="#services">See Services</a>
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-giant" aria-hidden="true">RED&nbsp;LION</div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span> The King of Plumbing — Long Island, NY</p>
+        <h1>24/7 Emergency<br>Plumbing.<br><em>Ready to Roar.</em></h1>
+        <p class="lead">Burst pipe at 2 AM? No hot water before guests arrive? Red Lion is owner-operated, licensed &amp; insured, with 30+ years of experience across Nassau &amp; Suffolk County.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-red" href="tel:+15162127879">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call (516) 212-7879
+          </a>
+          <a class="btn btn-ghost" href="#services">See Services
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+        </div>
+        <div class="hero-proof">
+          <div class="stars" aria-label="5 star rated">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+          </div>
+          <p>5-star rated on Google · Licensed &amp; Insured · License #4058</p>
+        </div>
       </div>
-      <p class="micro">24/7 Emergency · Licensed &amp; Insured · License #4058</p>
-    </div>
-    <div class="hero-visual">
-      <img src="assets/hero.webp" alt="Red Lion plumber repairing pipes under a kitchen sink">
-      <div class="float-card fc1"><strong>30+ Years</strong><span>Owner-operated</span></div>
-      <div class="float-card fc2"><strong>License #4058</strong><span>Licensed &amp; insured</span></div>
-      <div class="float-card fc3"><strong>24/7</strong><span>Emergency service</span></div>
-    </div>
-  </div>
-</section>
 
-<section id="services" class="section">
-  <div class="wrap">
-    <p class="eyebrow dark">What we fix</p>
-    <h2>Plumbing, heating &amp; drains — <span class="accent">done right.</span></h2>
-    <div class="cards">
-      <article class="card"><h3>Emergency Plumbing</h3><p>Burst pipes, major leaks and urgent repairs — answered 24/7, nights and holidays included.</p><a href="tel:+15162127879">Call for pricing →</a></article>
-      <article class="card"><h3>Heating</h3><p>No heat or no hot water? Heating repairs and service to get your home warm again.</p><a href="tel:+15162127879">Call for pricing →</a></article>
-      <article class="card"><h3>Drain Cleaning</h3><p>Slow or clogged drains cleared fast, from kitchen sinks to main lines.</p><a href="tel:+15162127879">Call for pricing →</a></article>
-      <article class="card"><h3>Water Heaters</h3><p>Repair and replacement of water heaters, sized right for your home.</p><a href="tel:+15162127879">Call for pricing →</a></article>
-      <article class="card"><h3>Leak Detection</h3><p>Hidden leaks found before they turn into water damage and big bills.</p><a href="tel:+15162127879">Call for pricing →</a></article>
-      <article class="card"><h3>Sewer, Toilets &amp; Faucets</h3><p>Sewer cleaning plus toilet and faucet repair and installation.</p><a href="tel:+15162127879">Call for pricing →</a></article>
+      <div class="hero-visual reveal">
+        <figure class="hero-photo">
+          <img src="assets/hero.webp" alt="Red Lion plumber repairing pipes under a kitchen sink">
+        </figure>
+        <div class="float-card fc-1">
+          <strong>30+</strong><span>Years of<br>Experience</span>
+        </div>
+        <div class="float-card fc-2">
+          <span class="fc-dot"></span>
+          <div><strong>Open Now</strong><span>24/7 Emergency</span></div>
+        </div>
+        <div class="float-card fc-3">
+          <strong>#4058</strong><span>Licensed &amp;<br>Insured</span>
+        </div>
+      </div>
     </div>
-  </div>
-</section>
 
-<section class="section alt">
-  <div class="wrap split">
-    <img class="split-img" src="assets/heater.webp" alt="Plumber installing a modern water heater">
+    <div class="trust-band" aria-label="Why homeowners call Red Lion">
+      <div class="trust-track">
+        <span>Licensed &amp; Insured</span><i></i>
+        <span>Owner-Operated</span><i></i>
+        <span>30+ Years Experience</span><i></i>
+        <span>24/7 Emergency</span><i></i>
+        <span>Nassau &amp; Suffolk County</span><i></i>
+        <span>Licensed &amp; Insured</span><i></i>
+        <span>Owner-Operated</span><i></i>
+        <span>30+ Years Experience</span><i></i>
+        <span>24/7 Emergency</span><i></i>
+        <span>Nassau &amp; Suffolk County</span><i></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section services" id="services">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow dark"><span class="eyebrow-line"></span> What We Do</p>
+        <h2>Every pipe, drain &amp; heater — <em>handled.</em></h2>
+        <p class="sec-sub">One call covers plumbing, heating and drains. Call for upfront pricing before any work begins.</p>
+      </div>
+
+      <div class="bento">
+        <article class="svc svc-big reveal">
+          <img src="assets/emergency.jpg" alt="Plumber fixing a leaking pipe under a sink">
+          <div class="svc-body">
+            <span class="svc-tag">24/7</span>
+            <h3>Emergency Plumbing</h3>
+            <p>Burst pipes, major leaks, flooding — day or night, we answer and we roll.</p>
+            <a href="tel:+15162127879" class="svc-link">Call for pricing
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+
+        <article class="svc reveal">
+          <img src="assets/drain.webp" alt="Plumber clearing a drain with professional equipment">
+          <div class="svc-body">
+            <h3>Drain Cleaning</h3>
+            <p>Clogged drains cleared fast with professional equipment.</p>
+            <a href="tel:+15162127879" class="svc-link">Call for pricing
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+
+        <article class="svc reveal">
+          <img src="assets/heater.webp" alt="Water heater installation and service">
+          <div class="svc-body">
+            <h3>Water Heaters</h3>
+            <p>No hot water? Repair and replacement, done right the first time.</p>
+            <a href="tel:+15162127879" class="svc-link">Call for pricing
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+
+        <article class="svc reveal">
+          <img src="assets/sink.jpg" alt="Plumber repairing plumbing under a kitchen sink">
+          <div class="svc-body">
+            <h3>Leak Detection &amp; Repair</h3>
+            <p>Hidden leaks found and fixed before they damage your home.</p>
+            <a href="tel:+15162127879" class="svc-link">Call for pricing
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+
+        <article class="svc svc-text reveal">
+          <div class="svc-body">
+            <span class="svc-tag light">Heating</span>
+            <h3>Heating Service</h3>
+            <p>Heating repairs and service to keep your home warm all winter.</p>
+            <a href="tel:+15162127879" class="svc-link">Call for pricing
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+
+        <article class="svc svc-text dark reveal">
+          <div class="svc-body">
+            <span class="svc-tag">Sewer · Toilets · Faucets</span>
+            <h3>Sewer, Toilets &amp; Faucets</h3>
+            <p>Sewer cleaning, toilet and faucet repair and installation.</p>
+            <a href="tel:+15162127879" class="svc-link">Call for pricing
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section class="section why" id="why">
+    <div class="wrap why-grid">
+      <div class="why-visual reveal">
+        <img src="assets/heater.webp" alt="Red Lion technician servicing a water heater">
+        <div class="why-badge">
+          <strong>30+</strong>
+          <span>Years serving<br>Long Island</span>
+        </div>
+      </div>
+      <div class="why-copy reveal">
+        <p class="eyebrow dark"><span class="eyebrow-line"></span> Why Red Lion</p>
+        <h2>The owner shows up. <em>Every time.</em></h2>
+        <p class="sec-sub">Red Lion is owner-operated — the name on the truck is the name on the job. No call centers, no strangers, no guesswork.</p>
+        <ul class="check-list">
+          <li>
+            <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>
+            <div><strong>Licensed &amp; Insured</strong><p>License #4058 — fully covered, fully accountable.</p></div>
+          </li>
+          <li>
+            <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>
+            <div><strong>30+ Years Experience</strong><p>Three decades of plumbing, heating and drain work on Long Island.</p></div>
+          </li>
+          <li>
+            <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>
+            <div><strong>True 24/7 Emergency</strong><p>One clear promise: when it's an emergency, we answer — day or night.</p></div>
+          </li>
+          <li>
+            <span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></span>
+            <div><strong>Upfront Pricing</strong><p>Call for pricing before work begins — no surprises after.</p></div>
+          </li>
+        </ul>
+        <a class="btn btn-red" href="tel:+15162127879">Call (516) 212-7879</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPECIALS -->
+  <section class="section specials" id="specials">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Membership &amp; Specials</p>
+        <h2>Save on every job, <em>all year.</em></h2>
+        <p class="sec-sub light">Membership plans with real discounts on service. Call for today's plan price and seasonal specials.</p>
+      </div>
+      <div class="plans">
+        <article class="plan reveal">
+          <p class="plan-name">Gold Plan</p>
+          <p class="plan-off">10%<span>off service</span></p>
+          <ul>
+            <li>10% discount on plumbing, heating &amp; drain service</li>
+            <li>Priority scheduling</li>
+            <li>Seasonal specials access</li>
+          </ul>
+          <a class="btn btn-ghost" href="tel:+15162127879">Ask for Plan Price</a>
+        </article>
+        <article class="plan plan-hot reveal">
+          <span class="plan-badge">Best Value</span>
+          <p class="plan-name">Platinum Plan</p>
+          <p class="plan-off">15%<span>off service</span></p>
+          <ul>
+            <li>15% discount on plumbing, heating &amp; drain service</li>
+            <li>Top priority emergency scheduling</li>
+            <li>Seasonal specials access</li>
+          </ul>
+          <a class="btn btn-red" href="tel:+15162127879">Ask for Plan Price</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section reviews">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow dark"><span class="eyebrow-line"></span> Customer Reviews</p>
+        <h2>Long Island calls <em>the King.</em></h2>
+      </div>
+      <div class="review-grid">
+        <article class="review reveal">
+          <div class="stars red" aria-label="5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+          </div>
+          <p class="review-name">John D.</p>
+          <p class="review-note">Featured customer review on redlionplumber.com</p>
+        </article>
+        <article class="review reveal">
+          <div class="stars red" aria-label="5 stars">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+          </div>
+          <p class="review-name">Maria S.</p>
+          <p class="review-note">Featured customer review on redlionplumber.com</p>
+        </article>
+        <article class="review review-cta reveal">
+          <p class="review-big">5-Star Rated<br>on Google</p>
+          <a class="btn btn-red" href="tel:+15162127879">Become Our Next Happy Customer</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- AREAS -->
+  <section class="section areas" id="areas">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow dark"><span class="eyebrow-line"></span> Service Areas</p>
+        <h2>Nassau &amp; Suffolk, <em>covered.</em></h2>
+        <p class="sec-sub">Based in Massapequa Park, serving homes across Long Island.</p>
+      </div>
+      <div class="chips reveal">
+        <span>Massapequa</span><span>Massapequa Park</span><span>Seaford</span><span>Merrick</span>
+        <span>Bellmore</span><span>Wantagh</span><span>Plainview</span><span>Amityville</span>
+        <span>Lindenhurst</span><span>Babylon</span><span>Copiague</span><span>Farmingdale</span>
+        <span>Melville</span><span>Huntington</span><span>Hempstead</span><span>Patchogue</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="wrap cta-inner reveal">
+      <p class="eyebrow light center"><span class="eyebrow-line"></span> Plumbing Emergency? <span class="eyebrow-line"></span></p>
+      <h2>Don't wait for<br>the water to win.</h2>
+      <p>One call, day or night. Licensed, insured, owner-operated.</p>
+      <a class="btn btn-white" href="tel:+15162127879">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Call (516) 212-7879
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-grid">
     <div>
-      <p class="eyebrow dark">Why Red Lion</p>
-      <h2>The King of Plumbing, <span class="accent">on your street.</span></h2>
-      <ul class="ticks">
-        <li><strong>Owner-operated</strong> — you deal with the owner, not a call center.</li>
-        <li><strong>Licensed &amp; insured</strong> — License #4058.</li>
-        <li><strong>30+ years</strong> serving Long Island homes.</li>
-        <li><strong>24/7 emergency</strong> — one clear promise, day and night.</li>
-      </ul>
-      <a class="btn solid" href="tel:+15162127879">Call (516) 212-7879</a>
+      <a class="brand" href="#top">
+        <span class="mark">RL</span>
+        <span class="brand-text"><strong>RED LION</strong><small>Plumbing · Heating · Drains</small></span>
+      </a>
+      <p class="footer-tag">The King of Plumbing — Ready to Roar 24/7.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Contact</h4>
+      <p>5020 Sunrise Hwy<br>Massapequa Park, NY 11762</p>
+      <p><a href="tel:+15162127879">(516) 212-7879</a><br>
+      <a href="mailto:contact@redlionplumber.com">contact@redlionplumber.com</a></p>
+    </div>
+    <div class="footer-col">
+      <h4>Hours</h4>
+      <p class="hours-line"><span class="pulse-dot"></span> 24/7 Emergency Service</p>
+      <p>Licensed &amp; Insured<br>License #4058</p>
     </div>
   </div>
-</section>
-
-<section id="specials" class="section">
-  <div class="wrap">
-    <p class="eyebrow dark">Specials &amp; membership</p>
-    <h2>Save with <span class="accent">Red Lion.</span></h2>
-    <div class="cards two">
-      <article class="card plan"><h3>Gold Membership</h3><p class="off">10% off</p><p>Member discount on services, plus priority scheduling. Call us for today's plan price.</p><a href="tel:+15162127879">Ask for plan price →</a></article>
-      <article class="card plan"><h3>Platinum Membership</h3><p class="off">15% off</p><p>Our biggest member discount with priority emergency service. Call us for today's plan price.</p><a href="tel:+15162127879">Ask for plan price →</a></article>
-    </div>
-    <p class="note">Seasonal specials change through the year — call <a href="tel:+15162127879">(516) 212-7879</a> for today's specials before you book.</p>
+  <div class="wrap footer-base">
+    <p>© Red Lion 24/7 Emergency Plumbing, Heating &amp; Drains. All rights reserved.</p>
   </div>
-</section>
-
-<section id="areas" class="section alt">
-  <div class="wrap">
-    <p class="eyebrow dark">Service areas</p>
-    <h2>Nassau &amp; Suffolk, <span class="accent">covered.</span></h2>
-    <p class="areas">Massapequa · Massapequa Park · Seaford · Merrick · Bellmore · Wantagh · Plainview · Amityville · Lindenhurst · Babylon · Copiague · Farmingdale · Melville · Huntington · Hempstead · Patchogue — and nearby Long Island towns.</p>
-    <a class="btn solid" href="tel:+15162127879">Check My Town — Call Now</a>
-  </div>
-</section>
-
-<section id="reviews" class="section">
-  <div class="wrap">
-    <p class="eyebrow dark">Reviews</p>
-    <h2>Neighbors who <span class="accent">called the Lion.</span></h2>
-    <div class="cards two">
-      <article class="card quote"><p class="stars">★★★★★</p><p>Customer review from John D. — featured on redlionplumber.com.</p><span>— John D.</span></article>
-      <article class="card quote"><p class="stars">★★★★★</p><p>Customer review from Maria S. — featured on redlionplumber.com.</p><span>— Maria S.</span></article>
-    </div>
-    <p class="note">See our Google reviews — 5-star rated on Long Island.</p>
-  </div>
-</section>
-
-<section class="cta-band">
-  <div class="wrap">
-    <h2>Water where it shouldn't be?</h2>
-    <p>24/7 Emergency — one call and the Lion is on his way.</p>
-    <a class="btn light" href="tel:+15162127879">Call (516) 212-7879</a>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap foot">
-    <div><strong>Red Lion 24/7 Emergency Plumbing, Heating &amp; Drains</strong><br>5020 Sunrise Hwy, Massapequa Park, NY 11762</div>
-    <div><a href="tel:+15162127879">(516) 212-7879</a><br><a href="mailto:contact@redlionplumber.com">contact@redlionplumber.com</a></div>
-    <div>Hours: <strong>24/7 Emergency</strong><br>Licensed &amp; Insured · License #4058</div>
-  </div>
-  <p class="credit">Demo website by Abdul Wahab</p>
 </footer>
 
-<a class="sticky-call" href="tel:+15162127879">Call Now — (516) 212-7879</a>
+<a class="sticky-call" href="tel:+15162127879">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+  <span>Call Now · 24/7</span>
+  <strong>(516) 212-7879</strong>
+</a>
+
 <script src="script.js"></script>
 </body>
 </html>
