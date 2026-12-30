@@ -8,22 +8,23 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="hero.css">
 </head>
 <body>
-<svg width="0" height="0" style="position:absolute"><defs>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="i-phone" viewBox="0 0 24 24"><path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.4 11.4 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.4 21 3 13.6 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1.02l-2.2 2.2z"/></symbol>
-<symbol id="i-shield" viewBox="0 0 24 24"><path fill="#c79c5a" d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z"/><path fill="#c1272d" d="M12 4.3 6.2 6.5V11c0 3.9 2.4 7.4 5.8 8.8 3.4-1.4 5.8-4.9 5.8-8.8V6.5z"/><path fill="#fff" d="m10.8 15.6-3-3 1.4-1.4 1.6 1.6 4-4 1.4 1.4z"/></symbol>
-<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="#c1272d"/><circle cx="12" cy="12" r="7.4" fill="#fff7ec"/><path fill="#241a16" d="M11.2 6.8h1.7v5.4l3.9 2.3-.9 1.5-4.7-2.8z"/><circle cx="12" cy="12" r="1.3" fill="#c79c5a"/></symbol>
-<symbol id="i-medal" viewBox="0 0 24 24"><path fill="#c1272d" d="M7 2l3.2 6H7.6L4.8 2zm10 0-2.2 6h-2.6L15.4 2z"/><circle cx="12" cy="15" r="6.8" fill="#c79c5a"/><circle cx="12" cy="15" r="4.8" fill="#a67c3f"/><path fill="#ffe9b0" d="m12 11.6 1 2.1 2.3.3-1.7 1.6.4 2.3-2-1.1-2 1.1.4-2.3-1.7-1.6 2.3-.3z"/></symbol>
-<symbol id="i-wrench" viewBox="0 0 24 24"><path fill="#c79c5a" d="M21.7 6.3a6 6 0 0 1-7.9 5.6L6 19.7a2.1 2.1 0 0 1-3-3l7.8-7.8A6 6 0 0 1 16.4 1l-3 3 2.4 2.4 3-3a6 6 0 0 1 2.9 2.9z"/></symbol>
-<symbol id="i-flame" viewBox="0 0 24 24"><path fill="#e0442e" d="M12 2s1 4.2-1.8 7C8.1 11.2 6.5 13 6.5 15.7A5.6 5.6 0 0 0 12.2 21a5.6 5.6 0 0 0 5.6-5.2c0-2-1-3.8-2-5.2-.5 1-1.2 1.8-2.1 2.3C14.3 9.2 13.2 5 12 2z"/><path fill="#f2b04a" d="M12 21a3.4 3.4 0 0 1-3.4-3.5c0-1.4.9-2.6 1.9-3.7.8-.8 1.5-1.8 1.5-3 1.8 1.2 3.4 3.4 3.4 6A3.4 3.4 0 0 1 12 21z"/></symbol>
-<symbol id="i-drop" viewBox="0 0 24 24"><path fill="#e0442e" d="M12 2.4s6.5 7.2 6.5 12a6.5 6.5 0 1 1-13 0c0-4.8 6.5-12 6.5-12z"/><ellipse cx="9.4" cy="13.5" rx="1.5" ry="2.8" fill="#fff" opacity=".55" transform="rotate(14 9.4 13.5)"/></symbol>
-<symbol id="i-drain" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="#c79c5a"/><circle cx="12" cy="12" r="7.2" fill="#241a16"/><g fill="#e8ddd2"><rect x="7.2" y="8.4" width="9.6" height="1.9" rx=".95"/><rect x="7.2" y="11.05" width="9.6" height="1.9" rx=".95"/><rect x="7.2" y="13.7" width="9.6" height="1.9" rx=".95"/></g></symbol>
-<symbol id="i-heater" viewBox="0 0 24 24"><rect x="6" y="2.8" width="12" height="18.4" rx="5" fill="#d8dee6"/><path fill="#c1272d" d="M6 8.6h12v4H6z"/><circle cx="12" cy="16.8" r="2.4" fill="#c79c5a"/></symbol>
-<symbol id="i-pipe" viewBox="0 0 24 24"><path fill="#c79c5a" d="M3 5h10a5 5 0 0 1 5 5v11h-5v-8.5A2.5 2.5 0 0 0 10.5 10H3z"/><path fill="#c1272d" d="M3 5h3v5H3zm10 12.8h5V21h-5z"/></symbol>
-<symbol id="i-pin" viewBox="0 0 24 24"><path fill="#c1272d" d="M12 22S4.6 15.7 4.6 9.8A7.4 7.4 0 0 1 12 2.4a7.4 7.4 0 0 1 7.4 7.4C19.4 15.7 12 22 12 22z"/><circle cx="12" cy="9.8" r="3" fill="#fff7ec"/><circle cx="12" cy="9.8" r="1.4" fill="#c79c5a"/></symbol>
-<symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="#c1272d"/><path fill="#fff" d="m10.7 15.8-3.2-3.2 1.5-1.5 1.7 1.7 4.3-4.3 1.5 1.5z"/></symbol>
-<symbol id="i-star" viewBox="0 0 24 24"><path fill="#e9a83a" d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.4L12 17.4l-5.8 3 1.1-6.4L2.6 9.4l6.5-.9z"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21.5s7.5-3.4 7.5-9.6V5.2L12 2.5 4.5 5.2v6.7c0 6.2 7.5 9.6 7.5 9.6z"/><path d="m8.8 11.6 2.2 2.2 4.2-4.4"/></g></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.2 2"/></g></symbol>
+<symbol id="i-medal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="m12 6.2 1 2 2.2.3-1.6 1.6.4 2.2-2-1-2 1 .4-2.2-1.6-1.6L11 8.2z"/><path d="m8.6 14.2-1.6 7.3 5-2.8 5 2.8-1.6-7.3"/></g></symbol>
+<symbol id="i-wrench" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+<symbol id="i-flame" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+<symbol id="i-drop" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 21.5a6.8 6.8 0 0 0 6.8-6.8c0-2-1-3.8-2.9-5.4C14.1 7.8 12.5 5.4 12 3c-.5 2.4-2.1 4.8-3.9 6.3C6.2 10.9 5.2 12.7 5.2 14.7A6.8 6.8 0 0 0 12 21.5z"/></symbol>
+<symbol id="i-drain" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M6.8 8.6h10.4M5.6 12h12.8M6.8 15.4h10.4"/></g></symbol>
+<symbol id="i-heater" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.8" width="11" height="18.4" rx="3.4"/><path d="M6.5 8.2h11"/><path d="M12 18.4a2.7 2.7 0 0 1-2.7-2.7c0-1.1.7-2 1.5-2.8.6-.6 1.2-1.4 1.2-2.4 1.4 1 2.7 2.7 2.7 5A2.7 2.7 0 0 1 12 18.4z"/></g></symbol>
+<symbol id="i-pipe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5h6.5A6.5 6.5 0 0 1 17 11v8.5"/><path d="M4 9.5h6.5a1.5 1.5 0 0 1 1.5 1.5v8.5"/><path d="M4 3v8M10.5 19.5h8"/></g></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19.5 10.2c0 5.3-7.5 11.3-7.5 11.3s-7.5-6-7.5-11.3a7.5 7.5 0 1 1 15 0z"/><circle cx="12" cy="10.2" r="2.8"/></g></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5" fill="currentColor"/><path fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="m8.4 12.4 2.5 2.5 4.7-5"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.4L12 17.4l-5.8 3 1.1-6.4L2.6 9.4l6.5-.9z"/></symbol>
 </defs></svg>
 
 <div id="loader"><div class="loader-logo"><img src="assets/logo.png" alt="Red Lion logo"><span class="ring"></span><span class="ring r2"></span></div><p>RED LION</p></div>
@@ -33,27 +34,32 @@
 <a class="pill call" href="tel:+15162127879"><span class="ph-ic"><svg><use href="#i-phone"/></svg></span><span>(516) 212-7879</span></a>
 </div></header>
 
-<section class="hero">
-<div class="glow"></div><div class="giant">RED&nbsp;LION</div>
-<div class="wrap hero-grid">
-<div class="hero-copy">
-<p class="eyebrow"><i class="dot"></i> OPEN NOW · 24/7 EMERGENCY · LONG ISLAND, NY</p>
+<section class="nh">
+<div class="nh-giant" aria-hidden="true">24/7</div>
+<div class="nh-wrap"><div class="nh-grid">
+<div class="nh-copy">
+<p class="nh-eyebrow"><i class="dot"></i> Open now · Long Island, NY</p>
 <h1>Emergency<br>plumbing.<br><em>Ready to roar.</em></h1>
-<p class="lead">Burst pipe, no hot water, backed-up drain — one call and the King of Plumbing is on the way. Nassau &amp; Suffolk County, day or night.</p>
-<div class="cta-row"><a class="pill big" href="tel:+15162127879"><span class="ph-ic lg"><svg><use href="#i-phone"/></svg></span>Call Now — 24/7</a><a class="pill ghost" href="#services">See services ↓</a></div>
-<div class="triage"><a href="tel:+15162127879"><svg class="ic"><use href="#i-pipe"/></svg>Burst pipe</a><a href="tel:+15162127879"><svg class="ic"><use href="#i-heater"/></svg>No hot water</a><a href="tel:+15162127879"><svg class="ic"><use href="#i-drain"/></svg>Clogged drain</a><a href="tel:+15162127879"><svg class="ic"><use href="#i-drop"/></svg>Leak</a></div>
-<p class="trust-line"><svg class="ic"><use href="#i-star"/></svg> 5-Star Rated on Google · Licensed &amp; Insured #4058</p>
-</div>
-<div class="hero-visual">
-<img src="assets/hero-main.webp" alt="Red Lion plumber">
-<div class="fcard fc1"><svg class="fic"><use href="#i-medal"/></svg><div><b>30+ Years</b><span>of experience</span></div></div>
-<div class="fcard fc2"><svg class="fic"><use href="#i-clock"/></svg><div><b><i class="dot"></i> Open Now</b><span>24/7 emergency service</span></div></div>
-<div class="fcard fc3"><svg class="fic"><use href="#i-shield"/></svg><div><b>License #4058</b><span>Licensed &amp; insured</span></div></div>
+<p class="nh-lead">Burst pipe, no hot water, backed-up drain — one call and the King of Plumbing is on the way. Nassau &amp; Suffolk County, day or night.</p>
+<div class="nh-cta"><a class="nh-btn nh-btn-solid" href="tel:+15162127879"><svg><use href="#i-phone"/></svg>Call Now — 24/7</a><a class="nh-btn nh-btn-ghost" href="#services">See services</a></div>
+<div class="nh-stats">
+<div><b>30+ Years</b><span>Experience</span></div>
+<div><b>#4058</b><span>Licensed &amp; insured</span></div>
+<div><b>5-Star</b><span>Rated on Google</span></div>
 </div>
 </div>
-<div class="marquee"><div class="track">
-<span>Licensed &amp; Insured</span><span>Owner-Operated</span><span>30+ Years</span><span>24/7 Emergency</span><span>Nassau &amp; Suffolk</span><span>Upfront Pricing</span>
-<span>Licensed &amp; Insured</span><span>Owner-Operated</span><span>30+ Years</span><span>24/7 Emergency</span><span>Nassau &amp; Suffolk</span><span>Upfront Pricing</span>
+<div class="nh-visual">
+<div class="nh-arch"><img src="assets/hero-main.webp" alt="Red Lion plumber"></div>
+<span class="nh-badge">Nassau &amp; Suffolk</span>
+<a class="nh-card" href="tel:+15162127879"><span class="nh-card-ic"><svg><use href="#i-phone"/></svg></span><span><b>(516) 212-7879</b><span>Open now · 24/7 emergency</span></span></a>
+</div>
+</div></div>
+<div class="nh-strip"><div class="nh-strip-in">
+<p>What happened?</p>
+<a href="tel:+15162127879"><svg><use href="#i-pipe"/></svg>Burst pipe</a>
+<a href="tel:+15162127879"><svg><use href="#i-heater"/></svg>No hot water</a>
+<a href="tel:+15162127879"><svg><use href="#i-drain"/></svg>Clogged drain</a>
+<a href="tel:+15162127879"><svg><use href="#i-drop"/></svg>Leak</a>
 </div></div>
 </section>
 
